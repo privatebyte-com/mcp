@@ -112,3 +112,11 @@ https://www.npmjs.com/package/privatebyte
 ## Support
 
 Open a ticket in the client area, or ask the agent to use `open_ticket`. Issues on this repository are welcome for documentation and client setup problems. Never paste an API key into an issue.
+
+
+## Related Open-Source & Agent Resources
+
+- **Full LLM & Agent Pricing Reference:** https://privatebyte.com/llms-full.txt (every page on `privatebyte.com` also supports `.md` URL suffixes and `Accept: text/markdown`)
+- **WireGuard Static IP Gateway Docker Sidecar:** https://github.com/privatebyte-com/gateway
+- **Open Infrastructure Datasets (CSV / JSON):** https://github.com/privatebyte-com/infrastructure-datasets
+- **Live 3-POP Exchange, AI & Bot Latency Directory:** https://privatebyte.com/tools/latency
