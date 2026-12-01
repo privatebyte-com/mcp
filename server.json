@@ -3,8 +3,12 @@
   "name": "com.privatebyte/mcp",
   "title": "PrivateByte",
   "description": "Manage PrivateByte servers, backups, proxies, billing and support tickets from an AI agent.",
+  "repository": {
+    "url": "https://github.com/privatebyte-com/mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://privatebyte.com/docs/api#mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
