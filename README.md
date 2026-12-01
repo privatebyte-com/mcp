@@ -1,3 +1,5 @@
+![PrivateByte MCP: Claude, Cursor or any MCP client connects to mcp.privatebyte.com and reaches your servers, backups, firewall, proxies, billing and tickets](assets/banner.png)
+
 # PrivateByte MCP server
 
 A hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [PrivateByte](https://privatebyte.com) hosting. Point Claude, Cursor or any MCP client at it and an AI agent can manage your servers, snapshots, backups, firewall, proxies, billing and support tickets.
