@@ -6,7 +6,7 @@ A hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [P
 
 - **Address:** `https://mcp.privatebyte.com`
 - **Transport:** Streamable HTTP (remote). Nothing to install.
-- **Sign-in:** an API key, sent as a Bearer token.
+- **Sign-in:** 1-click **OAuth 2.1 + PKCE + Dynamic Client Registration** (`RFC 7591` / `RFC 9728`, recommended), or a Bearer API key for headless/CI use.
 - **Registry name:** `com.privatebyte/mcp`
 - **Documentation:** https://privatebyte.com/docs/api#mcp
 
@@ -14,28 +14,49 @@ This repository holds the documentation and the registry listing. The server its
 
 ## Connect
 
-Create an API key in the client area under **Account, API keys**. Give it only the permissions the agent should have.
+### With OAuth (recommended — no manual API key)
+
+Point any OAuth-capable MCP client (Claude, ChatGPT, Cursor, VS Code, Windsurf) at `https://mcp.privatebyte.com`. Your browser opens to sign in and choose the exact scopes to grant.
 
 **Claude Code**
 
-```
-claude mcp add -t http privatebyte https://mcp.privatebyte.com -H "Authorization: Bearer YOUR_API_KEY"
+```bash
+claude mcp add --transport http privatebyte https://mcp.privatebyte.com
 ```
 
-**Clients that take a JSON file** (Cursor and others)
+**Clients that take a JSON file** (Cursor, Windsurf, VS Code)
 
 ```json
 {
   "mcpServers": {
     "privatebyte": {
+      "type": "http",
+      "url": "https://mcp.privatebyte.com"
+    }
+  }
+}
+```
+
+### With an API key (headless / CI)
+
+Create an API key in the client area under **Account, API keys** and pass it as a Bearer token:
+
+```bash
+claude mcp add --transport http privatebyte https://mcp.privatebyte.com \
+  --header "Authorization: Bearer YOUR_API_KEY"
+```
+
+```json
+{
+  "mcpServers": {
+    "privatebyte": {
+      "type": "http",
       "url": "https://mcp.privatebyte.com",
       "headers": { "Authorization": "Bearer YOUR_API_KEY" }
     }
   }
 }
 ```
-
-A client connects and lists the tools even with a wrong key. Only the calls fail, so run one tool to check the key.
 
 ## How it keeps an agent in bounds
 
