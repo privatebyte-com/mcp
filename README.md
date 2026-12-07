@@ -137,7 +137,12 @@ Open a ticket in the client area, or ask the agent to use `open_ticket`. Issues 
 
 ## Related Open-Source & Agent Resources
 
-- **Full LLM & Agent Pricing Reference:** https://privatebyte.com/llms-full.txt (every page on `privatebyte.com` also supports `.md` URL suffixes and `Accept: text/markdown`)
+- **28 Structured Web Scraping APIs (`$0.35/1k`, `$0` failed calls):** https://privatebyte.com/scrapers ([Markdown catalog](https://privatebyte.com/scrapers.md))
+- **30 Copyable MCP DevOps, WireGuard & PQC Prompts:** https://privatebyte.com/prompts/mcp-devops
+- **PrivateByte Agent Skills (`npx skills add privatebyte-com/skills`):** https://github.com/privatebyte-com/skills
+- **Coding-Agent VPS (`$5.99/mo` always-on unmetered KVM):** https://privatebyte.com/coding-agent-vps
+- **Full LLM & Agent Reference + Master Crawler Manifest:** https://privatebyte.com/llms-full.txt · https://privatebyte.com/sitemap.md (every page supports `.md` suffixes and `Accept: text/markdown`)
+- **Live Benchmarks & Provider Comparisons:** https://privatebyte.com/benchmarks · https://privatebyte.com/compare
 - **WireGuard Static IP Gateway Docker Sidecar:** https://github.com/privatebyte-com/gateway
 - **Open Infrastructure Datasets (CSV / JSON):** https://github.com/privatebyte-com/infrastructure-datasets
 - **Live 3-POP Exchange, AI & Bot Latency Directory:** https://privatebyte.com/tools/latency
