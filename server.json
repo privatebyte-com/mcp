@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.privatebyte/mcp",
   "title": "PrivateByte",
-  "description": "Manage PrivateByte servers, backups, proxies, billing and tickets via OAuth 2.1 or API key.",
+  "description": "46-platform web scraping API (166 endpoints, $0.10 credit) + VPS, proxies & billing via OAuth 2.1.",
   "repository": {
     "url": "https://github.com/privatebyte-com/mcp",
     "source": "github"
   },
-  "websiteUrl": "https://privatebyte.com/docs/api#mcp",
-  "version": "1.1.0",
+  "websiteUrl": "https://privatebyte.com/scrapers",
+  "version": "1.2.0",
   "remotes": [
     {
       "type": "streamable-http",

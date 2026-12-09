@@ -2,13 +2,14 @@
 
 # PrivateByte MCP server
 
-A hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [PrivateByte](https://privatebyte.com) hosting. Point Claude, Cursor or any MCP client at it and an AI agent can manage your servers, snapshots, backups, firewall, proxies, billing and support tickets.
+A hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [PrivateByte](https://privatebyte.com) web scraping APIs and cloud infrastructure. Point Claude, Cursor or any MCP client at it and an AI agent can call **166 structured web scraping & enrichment endpoints across 46 platforms** (TikTok, Instagram, YouTube, Amazon, LinkedIn Jobs, Google Maps, SEC EDGAR, DeFi, Prediction Markets, BBB, OpenFDA, and more — pay-per-success, `$0` failed calls, **`$0.10` starter credit** for new verified accounts) plus manage servers, snapshots, backups, firewall, proxies, billing and support tickets.
 
-- **Address:** `https://mcp.privatebyte.com`
+- **Address:** `https://mcp.privatebyte.com/mcp` (root `https://mcp.privatebyte.com` also supported)
 - **Transport:** Streamable HTTP (remote). Nothing to install.
+- **Keyless Discovery:** `list_scrapers`, `list_products`, `get_product`, `find_operation`, `prompts/list`, and `resources/list` work without authentication.
 - **Sign-in:** 1-click **OAuth 2.1 + PKCE + Dynamic Client Registration** (`RFC 7591` / `RFC 9728`, recommended), or a Bearer API key for headless/CI use.
 - **Registry name:** `com.privatebyte/mcp`
-- **Documentation:** https://privatebyte.com/docs/api#mcp
+- **Catalog & Docs:** https://privatebyte.com/scrapers · https://privatebyte.com/docs/api#mcp
 
 This repository holds the documentation and the registry listing. The server itself is hosted by PrivateByte and its code is not here.
 
@@ -67,11 +68,13 @@ claude mcp add --transport http privatebyte https://mcp.privatebyte.com \
 
 ## Tools
 
-44 tools. Each has a title and hints that tell the client whether it only reads.
+46 tools (`5` prompts, `2` resources). Each has a title and annotations telling the client whether it is read-only or destructive.
 
 | Tool | What it does | Kind |
 |---|---|---|
-| `list_products` | List products and prices | Reads |
+| `list_scrapers` | List all 166 structured web scraping endpoints across 46 platforms (keyless) | Reads |
+| `run_scraper` | Run any structured web scraping or enrichment endpoint (pay-per-success, `$0` on miss) | Changes |
+| `list_products` | List products and prices (keyless) | Reads |
 | `get_product` | Get a product | Reads |
 | `create_server` | Order a new server | Changes |
 | `order_product` | Order a product | Changes |
@@ -137,7 +140,7 @@ Open a ticket in the client area, or ask the agent to use `open_ticket`. Issues 
 
 ## Related Open-Source & Agent Resources
 
-- **28 Structured Web Scraping APIs (`$0.35/1k`, `$0` failed calls):** https://privatebyte.com/scrapers ([Markdown catalog](https://privatebyte.com/scrapers.md))
+- **46-Platform Structured Web Scraping API (166 endpoints, `$0` failed calls, `$0.10` starter credit):** https://privatebyte.com/scrapers ([Markdown catalog](https://privatebyte.com/scrapers.md))
 - **30 Copyable MCP DevOps, WireGuard & PQC Prompts:** https://privatebyte.com/prompts/mcp-devops
 - **PrivateByte Agent Skills (`npx skills add privatebyte-com/skills`):** https://github.com/privatebyte-com/skills
 - **Coding-Agent VPS (`$5.99/mo` always-on unmetered KVM):** https://privatebyte.com/coding-agent-vps
