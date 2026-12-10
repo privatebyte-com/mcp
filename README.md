@@ -1,4 +1,13 @@
-![PrivateByte MCP: Claude, Cursor or any MCP client connects to mcp.privatebyte.com and reaches your servers, backups, firewall, proxies, billing and tickets](assets/banner.png)
+<p align="center">
+  <img src="./assets/banner.svg" alt="PrivateByte mcp banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MCP-Streamable%20HTTP-111317?style=flat-square&labelColor=090a0b" alt="Streamable HTTP" />
+  <img src="https://img.shields.io/badge/endpoints-166%20live-111317?style=flat-square&labelColor=090a0b" alt="166 Live Endpoints" />
+  <img src="https://img.shields.io/badge/auth-OAuth%202.1%20%2F%20API%20Key-111317?style=flat-square&labelColor=090a0b" alt="OAuth 2.1 / API Key" />
+  <a href="https://privatebyte.com/docs"><img src="https://img.shields.io/badge/PrivateByte-Docs-fafafa?style=flat-square&labelColor=090a0b" alt="PrivateByte Docs" /></a>
+</p>
 
 # PrivateByte MCP server
 
