@@ -4,18 +4,18 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/MCP-Streamable%20HTTP-111317?style=flat-square&labelColor=090a0b" alt="Streamable HTTP" />
-  <img src="https://img.shields.io/badge/endpoints-166%20live-111317?style=flat-square&labelColor=090a0b" alt="166 Live Endpoints" />
+  <img src="https://img.shields.io/badge/endpoints-206%20live-111317?style=flat-square&labelColor=090a0b" alt="206 Live Endpoints" />
   <img src="https://img.shields.io/badge/auth-OAuth%202.1%20%2F%20API%20Key-111317?style=flat-square&labelColor=090a0b" alt="OAuth 2.1 / API Key" />
   <a href="https://privatebyte.com/docs"><img src="https://img.shields.io/badge/PrivateByte-Docs-fafafa?style=flat-square&labelColor=090a0b" alt="PrivateByte Docs" /></a>
 </p>
 
 # PrivateByte MCP server
 
-A hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [PrivateByte](https://privatebyte.com) Structured Data APIs and cloud infrastructure. Point Claude, Cursor or any MCP client at it and an AI agent can call **179 structured web data & enrichment endpoints across 53 platforms** (TikTok, Instagram, YouTube, Amazon, LinkedIn Jobs, Google Maps, SEC EDGAR, DeFi, Prediction Markets, BBB, OpenFDA, and more — pay-per-success, `$0` failed calls, **`$0.10` starter credit** for new verified accounts) plus manage servers, snapshots, backups, firewall, proxies, billing and support tickets.
+A hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [PrivateByte](https://privatebyte.com) Structured Data APIs and cloud infrastructure. Point Claude, Cursor or any MCP client at it and an AI agent can call **206 structured web data & enrichment endpoints across 57 platforms** (TikTok, Instagram, YouTube, Amazon, LinkedIn Jobs, Google Maps, Web Reader, Web SERP, SEC EDGAR, DeFi, Prediction Markets, BBB, OpenFDA, and more — pay-per-success, `$0` failed calls, **20 free keyless `run_data_api` trial calls every 24h with zero signup**, plus **`$0.10` starter credit** for new verified accounts) plus manage servers, snapshots, backups, firewall, proxies, billing and support tickets.
 
 - **Address:** `https://mcp.privatebyte.com/mcp` (root `https://mcp.privatebyte.com` also supported)
 - **Transport:** Streamable HTTP (remote). Nothing to install.
-- **Keyless Discovery:** `list_scrapers`, `list_products`, `get_product`, `find_operation`, `prompts/list`, and `resources/list` work without authentication.
+- **Zero-Signup Instant Trial (Keyless):** Connect with no header and call `list_data_apis`, `run_data_api` (**20 free live calls / 24h across 128 owned endpoints**, zero signup, zero card, zero API key), `list_products`, `get_product`, `find_operation`, `prompts/list`, and `resources/list`.
 - **Sign-in:** 1-click **OAuth 2.1 + PKCE + Dynamic Client Registration** (`RFC 7591` / `RFC 9728`, recommended), or a Bearer API key for headless/CI use.
 - **Registry name:** `com.privatebyte/mcp`
 - **Catalog & Docs:** https://privatebyte.com/data · https://privatebyte.com/docs/api#mcp
@@ -24,7 +24,21 @@ This repository holds the documentation and the registry listing. The server its
 
 ## Connect
 
-### With OAuth (recommended — no manual API key)
+### Zero-Signup Instant Trial (20 free live calls / 24h — no account, no API key)
+
+Add the remote server and call `run_data_api` immediately with no credentials:
+
+```bash
+claude mcp add --transport http privatebyte https://mcp.privatebyte.com/mcp
+```
+
+Prefer REST, SDKs, or n8n? Mint a 24-hour `pbt_...` trial key in one request (same shared 20-call / 24h pool):
+
+```bash
+curl -sS -X POST https://my.privatebyte.com/api/v1/data/trial-key
+```
+
+### With OAuth (recommended for full catalog + cloud infrastructure)
 
 Point any OAuth-capable MCP client (Claude, ChatGPT, Cursor, VS Code, Windsurf) at `https://mcp.privatebyte.com`. Your browser opens to sign in and choose the exact scopes to grant.
 
@@ -81,8 +95,8 @@ claude mcp add --transport http privatebyte https://mcp.privatebyte.com \
 
 | Tool | What it does | Kind |
 |---|---|---|
-| `list_scrapers` | List all 179 structured web data endpoints across 53 platforms (keyless) | Reads |
-| `run_scraper` | Run any structured web data or enrichment endpoint (pay-per-success, `$0` on miss) | Changes |
+| `list_data_apis` | List all 206 structured web data endpoints across 57 platforms (keyless; alias `list_scrapers`) | Reads |
+| `run_data_api` | Run any structured Data API endpoint (20 free keyless trial calls/24h across 128 owned endpoints; pay-per-success, `$0` on miss; alias `run_scraper`) | Changes |
 | `list_products` | List products and prices (keyless) | Reads |
 | `get_product` | Get a product | Reads |
 | `create_server` | Order a new server | Changes |
@@ -149,7 +163,9 @@ Open a ticket in the client area, or ask the agent to use `open_ticket`. Issues 
 
 ## Related Open-Source & Agent Resources
 
-- **53-Platform Structured Data API (179 endpoints, `$0` failed calls, `$0.10` starter credit):** https://privatebyte.com/data ([Markdown catalog](https://privatebyte.com/data.md))
+- **57-Platform Structured Data API (206 live endpoints, 20 free zero-signup calls/24h, `$0` failed calls):** https://privatebyte.com/data ([Markdown catalog](https://privatebyte.com/data.md))
+- **Official n8n Community Package (`n8n-nodes-privatebyte`, 7 nodes + 15 copy-paste templates):** https://privatebyte.com/n8n · https://github.com/privatebyte-com/n8n-nodes-privatebyte
+- **Official TypeScript & Python SDKs (`@privatebyte/data`, `privatebyte-data` with `PrivateByteData.trial()`):** https://github.com/privatebyte-com/privatebyte-data-sdk
 - **30 Copyable MCP DevOps, WireGuard & PQC Prompts:** https://privatebyte.com/prompts/mcp-devops
 - **PrivateByte Agent Skills (`npx skills add privatebyte-com/skills`):** https://github.com/privatebyte-com/skills
 - **Coding-Agent VPS (`$5.99/mo` always-on unmetered KVM):** https://privatebyte.com/coding-agent-vps

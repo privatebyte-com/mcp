@@ -2,21 +2,21 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.privatebyte/mcp",
   "title": "PrivateByte",
-  "description": "53-platform structured web data API (179 endpoints, $0.10 credit) + VPS, proxies & billing.",
+  "description": "57-platform structured Data API (206 live endpoints, 20 free keyless trial calls/24h) + VPS, proxies & sandboxes.",
   "repository": {
     "url": "https://github.com/privatebyte-com/mcp",
     "source": "github"
   },
   "websiteUrl": "https://privatebyte.com/data",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.privatebyte.com",
+      "url": "https://mcp.privatebyte.com/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional. Omit to sign in with 1-click OAuth 2.1 (auto-discovered), or pass 'Bearer <API key>' for headless/CI.",
+          "description": "Optional. Omit for keyless discovery + 20 free live run_data_api trial calls/24h (zero signup) or 1-click OAuth 2.1, or pass 'Bearer <API key>' for full access.",
           "isRequired": false,
           "isSecret": true
         }
