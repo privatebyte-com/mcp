@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.privatebyte/mcp",
   "title": "PrivateByte",
-  "description": "57-platform structured Data API (206 live endpoints, 20 free keyless trial calls/24h) + VPS, proxies & sandboxes.",
+  "description": "57-platform Data API (206 endpoints, 20 free keyless calls/24h) + KVM VPS, proxies & sandboxes.",
   "repository": {
     "url": "https://github.com/privatebyte-com/mcp",
     "source": "github"
