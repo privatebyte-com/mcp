@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/endpoints-206%20live-111317?style=flat-square&labelColor=090a0b" alt="206 Live Endpoints" />
   <img src="https://img.shields.io/badge/auth-OAuth%202.1%20%2F%20API%20Key-111317?style=flat-square&labelColor=090a0b" alt="OAuth 2.1 / API Key" />
   <a href="https://privatebyte.com/docs"><img src="https://img.shields.io/badge/PrivateByte-Docs-fafafa?style=flat-square&labelColor=090a0b" alt="PrivateByte Docs" /></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-privatebyte-com-mcp-66b94c8e"><img src="https://mcp-index.tensorblock.co/v1/servers/github-privatebyte-com-mcp-66b94c8e/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 # PrivateByte MCP server
